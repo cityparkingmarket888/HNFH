@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>新竹南寮漁港導覽圖</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      background: #4b9b9b;
+    }
+
+    .map-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 1250px;
+      margin: 0 auto;
+      line-height: 0;
+    }
+
+    .map-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 0;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .hotspot {
+      position: absolute;
+      display: block;
+      text-decoration: none;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      background: transparent;
+      border-radius: 16px;
+    }
+
+    .hotspot:focus-visible {
+      outline: 3px solid rgba(255, 255, 255, 0.9);
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <main class="map-wrap" aria-label="新竹南寮漁港導覽圖">
+    <img src="map.png" alt="新竹南寮漁港導覽圖" />
+
+    <a class="hotspot" aria-label="魚鱗天梯" href="https://maps.app.goo.gl/hExdLHMeNH4ggqrp9" target="_blank" rel="noopener noreferrer" style="left: 6.3%; top: 4.8%; width: 23.8%; height: 12.6%;"></a>
+    <a class="hotspot" aria-label="國際風箏賽場" href="https://maps.app.goo.gl/WhSs8xudSoMbKXTr5" target="_blank" rel="noopener noreferrer" style="left: 31.0%; top: 19.1%; width: 35.5%; height: 12.0%;"></a>
+    <a class="hotspot" aria-label="南寮舊魚港" href="https://maps.app.goo.gl/RChzJSVkXZ589EcZ6" target="_blank" rel="noopener noreferrer" style="left: 73.0%; top: 20.2%; width: 23.5%; height: 8.4%;"></a>
+    <a class="hotspot" aria-label="波光市集" href="https://maps.app.goo.gl/wL2Pi8t4WJR8T3VKA" target="_blank" rel="noopener noreferrer" style="left: 14.8%; top: 36.5%; width: 25.6%; height: 8.8%;"></a>
+    <a class="hotspot" aria-label="漁產品直銷中心" href="https://maps.app.goo.gl/tNWyyaXUR3pMiuNR9" target="_blank" rel="noopener noreferrer" style="left: 5.7%; top: 48.0%; width: 31.6%; height: 11.4%;"></a>
+    <a class="hotspot" aria-label="新竹漁港遊客服務中心" href="https://maps.app.goo.gl/4W8zmQESeErcYbwH8" target="_blank" rel="noopener noreferrer" style="left: 58.0%; top: 41.0%; width: 27.7%; height: 10.8%;"></a>
+    <a class="hotspot" aria-label="南寮運動公園" href="https://maps.app.goo.gl/JZ2zwFoqASnjg9hJ8" target="_blank" rel="noopener noreferrer" style="left: 75.0%; top: 75.5%; width: 24.0%; height: 12.0%;"></a>
+  </main>
+</body>
+</html>
